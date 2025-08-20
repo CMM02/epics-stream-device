@@ -5,11 +5,11 @@ InTerminator = LF;
 
 getRand {
     out "RAND"; in "%f";
-    # ExtraInput = Ignore;
 }
 
-getTime {
-    out "TIME"; in "%s %s";
+getDatetime {
+    # out "TIME"; in "%[\S+ \S+]";
+    out "TIME"; in "%s %(\$1)s";
 }
 
 # Connect a stringout record to this to get
