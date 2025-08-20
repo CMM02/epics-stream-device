@@ -8,7 +8,7 @@ getRand {
 }
 
 getDatetime {
-    # out "TIME"; in "%[\S+ \S+]";
+    # out "TIME"; in "%#s";
     out "TIME"; in "%s %(\$1)s";
 }
 
