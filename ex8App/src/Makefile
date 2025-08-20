@@ -5,7 +5,7 @@
 TOP=../..
 
 include $(TOP)/configure/CONFIG
-include "asyn.dbd"
+# include "asyn.dbd"
 #----------------------------------------
 #  ADD MACRO DEFINITIONS AFTER THIS LINE
 #=============================
@@ -26,8 +26,8 @@ ex8_DBD += asyn.dbd
 ex8_DBD += drvAsynIPPort.dbd
 
 # Add all the support libraries needed by this IOC
+ex8_LIBS += stream
 ex8_LIBS += asyn
-ex8_LIBDS += stream
 
 # ex8_registerRecordDeviceDriver.cpp derives from ex8.dbd
 ex8_SRCS += ex8_registerRecordDeviceDriver.cpp

@@ -1,0 +1,13 @@
+record(ai, "$(user):rand") {
+    field(DESC, "Random Number")
+    field(DTYP, "stream")
+    field(SCAN, "1 second")
+    field(INP,  "@stream_sim.proto getRand DEV1")
+}
+
+# record(stringin, "$(user):time") {
+#     field(DESC, "Time")
+#     field(DTYP, "stream")
+#     field(SCAN, "1 second")
+#     field(INP,  "@stream_sim.proto getTime DEV1")
+# }
