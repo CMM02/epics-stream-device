@@ -39,6 +39,16 @@ ex8_SRCS_vxWorks += -nil-
 # Add support from base/src/vxWorks if needed
 #ex8_OBJS_vxWorks += $(EPICS_BASE_BIN)/vxComLibrary
 
+
+
+# Link QSRV (pvAccess Server) if available
+ifdef EPICS_QSRV_MAJOR_VERSION
+    ex8_LIBS += qsrv
+    ex8_LIBS += $(EPICS_BASE_PVA_CORE_LIBS)
+    ex8_DBD += PVAServerRegister.dbd
+    ex8_DBD += qsrv.dbd
+endif
+
 # Finally link to the EPICS Base libraries
 ex8_LIBS += $(EPICS_BASE_IOC_LIBS)
 

@@ -1,15 +1,15 @@
 # This is an example protocol file
 
 Terminator = CR LF;
-InTerminator = "";
+InTerminator = LF;
 
 getRand {
     out "RAND"; in "%f";
-    ExtraInput = Ignore;
+    # ExtraInput = Ignore;
 }
 
 getTime {
-    out "TIME"; in "%s";
+    out "TIME"; in "%s %s";
 }
 
 # Connect a stringout record to this to get
