@@ -14,5 +14,6 @@ record(stringin, "$(user):date") {
     field(DESC, "Date")
     field(DTYP, "stream")
     field(SCAN, "1 second")
+    # field(INP,  "@stream_sim.proto getDatetime DEV1")
     field(INP,  "@stream_sim.proto getDatetime($(user):time) DEV1")
 }
